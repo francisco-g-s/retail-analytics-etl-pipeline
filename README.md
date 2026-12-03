@@ -11,7 +11,7 @@ Pipeline de datos **End-to-End** automatizado que ingesta información de catál
 ![Interfaz del Dashboard](./docs/retail_etl_interface.png)
 
 ### Demo en Vídeo (33s)
-* [Ver vídeo demostración de uso (33s)](./docs/video_interfaz_retail_etl.mp4)
+* [Ver vídeo demostración de uso (33s)](./docs/video_interfaz_retail_etl.gif)
 
 ## Arquitectura y Stack Tecnológico
 
