@@ -87,25 +87,6 @@ Este proyecto implementa un flujo automatizado, testeado y reproducible que:
 
 ---
 
-## Arquitectura y Stack Tecnológico
-
-```text
-[API DummyJSON + Simulador]
-        │
-        ▼
-1. EXTRACT (httpx) ──────────────► data/raw/products_raw.json (Capa Bronze)
-        │
-        ▼
-2. TRANSFORM (Polars + pytest) ──► data/processed/*.parquet (Capa Silver)
-        │
-        ▼
-3. LOAD (psycopg / SQL Upserts) ──► PostgreSQL en Supabase (Capa Gold - bi_sales)
-        │
-        ├──► Automatización: GitHub Actions (Cron diario + ejecución manual)
-        └──► Visualización: Dashboard interactivo en Streamlit + Plotly
-```
-
-
 ## Estructura del Proyecto
 
 retail-analytics-etl-pipeline
