@@ -5,6 +5,8 @@ import pandas as pd
 import plotly.express as px
 import psycopg
 import streamlit as st
+import time
+from src.main import run_pipeline
 
 load_dotenv(override=True)
 
@@ -169,6 +171,11 @@ def main() -> None:
     top_l, top_r = st.columns([5, 1])
     with top_r:
         if st.button("Refrescar datos", use_container_width=True):
+            try:
+                with st.spinner("Ejecutando pipeline ETL y actualizando Supabase..."):
+                    run_pipeline(sales_seed=int(time.time()))
+            except Exception as exc:
+                st.error(f"Error al refrescar datos desde el ETL: {exc}")
             st.cache_data.clear()
             st.rerun()
 
