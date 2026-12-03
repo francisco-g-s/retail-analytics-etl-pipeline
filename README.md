@@ -109,14 +109,14 @@ retail-analytics-etl-pipeline
 ├── dashboard/
 │   └── app.py                 # Interfaz visual con Streamlit y Plotly
 ├── tests/
-│   └── test_transform.py      # Pruebas unitarias con pytest
-├── Dockerfile                 # Cómo se construye la imagen con Python + librerías
+│   └── test_transform.py      # Prueba unitaria con pytest
+├── Dockerfile                 # Imagen Python y librerias
 ├── docker-compose.yml         # Define los servicios (etl y dashboard)
-├── .dockerignore              # Evita meter basura (.env, venv, .git) en la imagen
-├── .env.example               # Plantilla de variables de entorno (sin claves reales)
-├── .gitignore                 # Evita subir .env o archivos innecesarios a GitHub
-├── requirements.txt           # Lista de librerías de Python
-└── README.md                  # Explicación del proyecto para GitHub
+├── .dockerignore              
+├── .env.example               
+├── .gitignore                 
+├── requirements.txt           # Lista de dependencias
+└── README.md                  
 ```
 
 
