@@ -1,6 +1,6 @@
 # Retail Analytics & Pricing ETL Pipeline
 
-> **Live Dashboard:** [Probar Demo en Streamlit](https://retail-etl-dashboard.streamlit.app/)
+> **Live Dashboard:** [Probar Demo en Streamlit](https://retail-etl-dashboard.streamlit.app/) **https://retail-etl-dashboard.streamlit.app/**
 
 Pipeline de datos **End-to-End** automatizado que ingesta información de catálogo desde una API pública (**DummyJSON**), simula operaciones comerciales, limpia y valida registros con **Polars** y **Parquet**, almacena un modelo dimensional en **PostgreSQL (Supabase)** y expone métricas de negocio y calidad del dato en un cuadro de mando interactivo con **Streamlit** y **Plotly**.
 
