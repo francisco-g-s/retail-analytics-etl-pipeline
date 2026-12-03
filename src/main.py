@@ -11,14 +11,14 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 
-def run_pipeline() -> None:
+def run_pipeline(sales_seed: int | None = 42) -> None:
     settings = get_settings()
     logger.info("Iniciando pipeline ETL de ventas...")
 
     raw_products = fetch_products(settings.api_products_url, settings.raw_data_dir)
     logger.info("Extraídos %s productos crudos.", len(raw_products))
 
-    raw_sales = simulate_sales(raw_products)
+    raw_sales = simulate_sales(raw_products, seed=sales_seed)
     logger.info("Simuladas %s transacciones de venta.", len(raw_sales))
 
     products_df = transform_products(raw_products, settings.processed_data_dir)
