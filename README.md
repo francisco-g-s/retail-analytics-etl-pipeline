@@ -89,6 +89,7 @@ Este proyecto implementa un flujo automatizado, testeado y reproducible que:
 
 ## Estructura del Proyecto
 
+```text
 retail-analytics-etl-pipeline
 ├── .github/
 │   └── workflows/
@@ -116,7 +117,7 @@ retail-analytics-etl-pipeline
 ├── .gitignore                 # Evita subir .env o archivos innecesarios a GitHub
 ├── requirements.txt           # Lista de librerías de Python
 └── README.md                  # Explicación del proyecto para GitHub
-
+```
 
 
 **Cómo funciona el pipeline paso a paso:**
