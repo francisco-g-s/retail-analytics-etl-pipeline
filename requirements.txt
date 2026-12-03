@@ -1,0 +1,10 @@
+httpx
+polars
+pyarrow
+psycopg[binary]
+python-dotenv
+streamlit
+plotly
+pandas
+numpy
+pytest

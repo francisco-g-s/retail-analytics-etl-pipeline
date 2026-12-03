@@ -1,0 +1,29 @@
+# Entornos virtuales y caché de Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Archivos temporales y salidas locales pesadas
+*.log
+*.tmp
+temp_*
+data/raw/*.json
+data/raw/*.csv
+data/processed/*.parquet
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# IDE / Sistema operativo
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db

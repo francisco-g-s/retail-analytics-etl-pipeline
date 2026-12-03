@@ -1,0 +1,22 @@
+services:
+  etl:
+    build: .
+    container_name: ecommerce-etl
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    command: ["python", "-m", "src.main"]
+    profiles:
+      - etl
+
+  dashboard:
+    build: .
+    container_name: ecommerce-dashboard
+    env_file:
+      - .env
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+    command: ["streamlit", "run", "dashboard/app.py", "--server.port=8501", "--server.address=0.0.0.0"]
