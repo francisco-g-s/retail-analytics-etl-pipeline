@@ -25,7 +25,7 @@ def simulate_sales(
     products: list[dict],
     days: int = 14,
     orders_per_day: int = 25,
-    seed: int = 42,
+    seed: int | None = 42,
 ) -> list[dict]:
     """Simula pedidos diarios multicanal a partir de los productos extraídos."""
     rng = random.Random(seed)
