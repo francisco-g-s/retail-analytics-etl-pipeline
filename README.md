@@ -13,6 +13,23 @@ Pipeline de datos **End-to-End** automatizado que ingesta información de catál
 ### Demo en Vídeo (33s)
 * [Ver vídeo demostración de uso (33s)](./docs/video_interfaz_retail_etl.mp4)
 
+## Arquitectura y Stack Tecnológico
+
+```text
+[API DummyJSON + Simulador]
+        │
+        ▼
+1. EXTRACT (httpx) ──────────────► data/raw/products_raw.json (Capa Bronze)
+        │
+        ▼
+2. TRANSFORM (Polars + pytest) ──► data/processed/*.parquet (Capa Silver)
+        │
+        ▼
+3. LOAD (psycopg / SQL Upserts) ──► PostgreSQL en Supabase (Capa Gold - bi_sales)
+        │
+        ├──► Automatización: GitHub Actions (Cron diario + ejecución manual)
+        └──► Visualización: Dashboard interactivo en Streamlit + Plotly
+```
 
 ```mermaid
 flowchart LR
