@@ -143,7 +143,7 @@ retail-analytics-etl-pipeline
 ### 1. Clonar el repositorio y preparar el entorno
 
 ```bash
-git clone [https://github.com/francisco-g-s/retail-analytics-etl-pipeline.git](https://github.com/francisco-g-s/retail-analytics-etl-pipeline.git)
+git clone https://github.com/francisco-g-s/retail-analytics-etl-pipeline.git
 cd retail-analytics-etl-pipeline
 python -m venv .venv
 source .venv/bin/activate  # En Windows: .venv\Scripts\activate
@@ -156,7 +156,7 @@ Crea un archivo `.env` a partir de `.env.example`:
 
 ```env
 DATABASE_URL=postgresql://postgres:TU_CONTRASEÑA@db.TU_PROYECTO.supabase.co:5432/postgres?sslmode=require
-API_PRODUCTS_URL=[https://dummyjson.com/products?limit=100](https://dummyjson.com/products?limit=100)
+API_PRODUCTS_URL=https://dummyjson.com/products?limit=100
 RAW_DATA_DIR=data/raw
 PROCESSED_DATA_DIR=data/processed
 ```
