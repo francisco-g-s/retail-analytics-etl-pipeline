@@ -1,8 +1,9 @@
 name: Daily Sales ETL Pipeline
 
 on:
-  schedule:
-    - cron: "0 7 * * *"
+  # Desactivado para evitar ejecuciones automáticas sin credenciales en este repo de muestra:
+  # schedule:
+  #   - cron: "0 7 * * *"
   workflow_dispatch:
 
 concurrency:
