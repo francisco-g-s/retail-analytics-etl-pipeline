@@ -192,11 +192,10 @@ docker compose --profile etl run --rm etl
 # Levantar el dashboard en local con Docker (http://localhost:8501)
 docker compose up -d dashboard
 
+# Ejecutar pruebas unitarias dentro del contenedor ETL
+docker compose --profile etl run --rm etl pytest
+```
 
 ## ⚠️ Observaciones y Avisos
 
 - **Plan gratuito y arranque en frío:** La aplicación está desplegada en el plan gratuito de Streamlit Community Cloud. Si lleva un tiempo inactiva, el primer acceso puede tardar unos segundos en despertar (normalmente de 10 a 20 segundos).
-
-# Ejecutar pruebas unitarias dentro del contenedor ETL
-docker compose --profile etl run --rm etl pytest
-```
